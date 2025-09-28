@@ -96,6 +96,7 @@
             -webkit-text-fill-color: transparent;
         }
 
+
         .info-item {
             display: flex;
             align-items: flex-start;
@@ -471,12 +472,12 @@
                     
                     // Scroll to error message
                     errorMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                })
+                }) 
                 .finally(function() {
                     // Remove loading state
                     submitBtn.classList.remove('btn-loading');
                     submitBtn.disabled = false;
-                });
+                }); 
         });
     </script>
 </body>
